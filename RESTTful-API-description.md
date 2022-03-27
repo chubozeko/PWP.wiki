@@ -95,7 +95,7 @@ This section is important because it outlines the concepts that you will later i
 The API allows users to add, update and remove recipes. These recipes can be added to a collection of recipes called a cookbook. The cookbook would have a name, short description and a list of recipes saved to it. Each recipe contains properties such as recipe name, preparation time, cooking time, meal type, servings and number of calories, as well as a list of recipe ingredients and instructions. An ingredient has a name and can be added if it doesn't already exist. Each recipe ingredient defines a predefined ingredient with the amount and measuring unit required for the specific recipe.
 A user has a basic profile with their username and a list of their cookbooks, a list of their saved recipes (if they were not assigned to a cookbook) and a list of recipes they created.
 
-
+![](uploads/RecipeAPI_diagram_v1.png)
 ---
 
 ## API uses
