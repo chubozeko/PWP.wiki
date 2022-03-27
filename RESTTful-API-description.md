@@ -94,6 +94,7 @@ This section is important because it outlines the concepts that you will later i
 The API allows users to add, update and remove recipes. These recipes can be added to a collection of recipes called a cookbook. The cookbook would have a name, short description and a list of recipes saved to it. Each recipe contains properties such as recipe name, preparation time, cooking time, meal type, servings and number of calories, as well as a list of recipe ingredients and instructions. An ingredient has a name and can be added if it doesn't already exist. Each recipe ingredient defines a predefined ingredient with the amount and measuring unit required for the specific recipe.
 A user has a basic profile with their username and a list of their cookbooks, a list of their saved recipes (if they were not assigned to a cookbook) and a list of recipes they created.
 
+
 ---
 
 ## API uses
@@ -137,15 +138,24 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 :pencil2: 
-1. _Spoonacular recipe and food API_ - https://spoonacular.com/food-api
-2. _TheMealDB_ - https://www.themealdb.com/api.php
+[**Spoonacular recipe and food API**](https://spoonacular.com/food-api) - 
+This RESTful API uses HTTP requests to interact with its resources and it provides numerous services: 
+> * Semantic search: a search process that uses language processing techniques to analyze a given phrase and carefully search for a recipe. 
+> * Recipe analysis: classifies recipes according to diets, allergies, cuisines, etc.
+> * Visualizes ingredients: shows the images of ingredients and recipe steps for quicker reading
+> * Recipe Price Breakdown: it breaks down the prices of the ingredients for users to know the total recipe cost and cost per serving
+> * Nutritional Information: provides all the nutritional information of the recipe
+> * Instruction Analysis: breaks down recipe instructions into simple steps, showing images of the equipment or recipe
+
+The systems that utilize the Spoonacular API include [SlimFast](https://play.google.com/store/apps/details?id=com.slimfast.app), [Mealplana](https://mealplana.com/) and [Gymmio](https://www.gymm.io/).
+
 ---
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|RESTTful API description|Chubo Zeko|2 hrs| 
+|RESTTful API description|Chubo Zeko|3 hrs| 
 |||| 
 |||| 
 |||| 
