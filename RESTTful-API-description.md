@@ -60,10 +60,11 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: 
+The Recipe Web API provides an interface for people to manage recipes and ingredients. Recipes can be added, edited, and removed by users with access. Each recipe contains a list of its ingredients, the cooking instructions and other properties related to the recipe like preparation and cooking time. Each recipe ingredient would include the ingredient's name, its specified amount and its unit of measurement (e.g. 100 grams of Sugar).
+This API could exist as part of a cooking website where users can find recipes on the platform using different search filters, add and edit their own recipes, and save recipes into a "cookbook".
 
 ---
-
 
 ## Main concepts and relations
 <details>
@@ -89,7 +90,9 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: *Write your text here and draw the diagram* 
+The API allows users to add, update and remove recipes. These recipes can be added to a collection of recipes called a cookbook. The cookbook would have a name, short description and a list of recipes saved to it. Each recipe contains properties such as recipe name, preparation time, cooking time, meal type, servings and number of calories, as well as a list of recipe ingredients and instructions. An ingredient has a name and can be added if it doesn't already exist. Each recipe ingredient defines a predefined ingredient with the amount and measuring unit required for the specific recipe.
+A user has a basic profile with their username and a list of their cookbooks, a list of their saved recipes (if they were not assigned to a cookbook) and a list of recipes they created.
 
 ---
 
@@ -107,8 +110,12 @@ Describe at least two clients or services that could use your Web API. You must 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+<strong> Usage Example 1: Recipe Pin Board </strong> - A website where people can create and post recipes, as well as compose cookbooks consisting of their favourite recipes. This client webpage could use our Web API as the mechanism to save a collection of recipes and ingredients and it would have a similar interface to websites like Pinterest and Tumblr.
 
+<strong> Usage Example 2: Meal Plan App </strong> - A web application where people can create dietary meal plans using their own recipes or recipes with their required calories or meal types. This client could be linked to a fitness application that could recommend certain meals based on the user's exercises.
+
+<strong> Usage Example 3: Meal Prep </strong> - A web application where people can create or find recipes based on the ingredients they have, and plan their meals for the week. Potentially, this client could use the planned meal recipes to create a shopping list of the required ingredients the user needs to buy, and recommend stores to buy them from.
 
 
 ## Related work
@@ -129,15 +136,16 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
-
+:pencil2: 
+1. _Spoonacular recipe and food API_ - https://spoonacular.com/food-api
+2. _TheMealDB_ - https://www.themealdb.com/api.php
 ---
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|RESTTful API description|Chubo Zeko|2 hrs| 
 |||| 
 |||| 
 |||| 
