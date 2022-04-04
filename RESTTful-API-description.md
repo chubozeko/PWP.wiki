@@ -62,8 +62,8 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: 
 
-The Recipe Web API provides an interface for people to manage recipes and ingredients. Recipes can be added, edited, and removed by users with access. Each recipe contains a list of its ingredients, the cooking instructions and other properties related to the recipe like preparation and cooking time. Each recipe ingredient would include the ingredient's name, its specified amount and its unit of measurement.
 This API could exist as part of a cooking website where users can find recipes on the platform using different search filters, add and edit their own recipes, and save recipes into a cookbook.
+The Recipe Web API provides an interface for people to manage recipes and ingredients. Recipes can be added, edited, and removed by the users that created them. Each recipe contains a list of ingredients, cooking instructions and other properties related to the recipe like preparation and cooking time. Each recipe ingredient includes the ingredient's name, a specified amount required for that recipe and its unit of measurement. The user can create cookbooks that are a collection of recipes.
 
 ---
 
@@ -93,10 +93,27 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2:  
 The API allows users to add, update and remove recipes. These recipes can be added to a collection of recipes called a cookbook. The cookbook would have a name, short description and a list of recipes saved to it. Each recipe contains properties such as recipe name, preparation time, cooking time, meal type, servings and number of calories, as well as a list of recipe ingredients and instructions. An ingredient has a name and can be added if it doesn't already exist. Each recipe ingredient defines a predefined ingredient with the amount and measuring unit required for the specific recipe.
-A user has a basic profile with their username and a list of their cookbooks, a list of their saved recipes (if they were not assigned to a cookbook) and a list of recipes they created.
+A user has a basic profile with their username, and are linked to their created cookbooks, their saved recipes (if they were not assigned to a cookbook) and their created recipes.
 
-![](uploads/RecipeAPI_diagram_v1.png)
+![](uploads/RecipeAPI_-_D1.png)
+
+```
+api 
+├── cookbook 
+│   └── {cookbook}
+│          └── recipe
+│                └── {recipe}
+│                       └── ingredient
+│                              └── {ingredient}
+├── recipe
+│       └── {recipe}
+│               └── ingredient
+│                       └── {ingredient}
+└── ingredient
+        └── {ingredient}
+```
 ---
+
 
 ## API uses
 <details>
@@ -154,9 +171,9 @@ The systems that utilize the Spoonacular API include [SlimFast](https://play.goo
 
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|RESTful API description|Chubo Zeko|3 hrs| 
+|**Task** | **Student**| **Estimated time** |
+|:------: |:----------:|:------------------:|
+|RESTful API description|Chubo Zeko|       4 hrs        | 
 |||| 
 |||| 
 |||| 

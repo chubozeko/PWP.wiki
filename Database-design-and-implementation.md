@@ -79,9 +79,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 ## Recipe Table
+A recipe contains the meal information such as recipe name, preparation time, cooking time, meal type, servings and number of calories, as well as the instructions/steps of how to prepare and cook the meal. It is connected to various recipe ingredients that are described in the cooking steps.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |recipe_id|INT|NOT NULL|unique id to each recipe created|UNIQUE|primary| 
 |recipe_name|STRING|NOT NULL|a string represents the name of the recipe|DEFAULT|none| 
 |prep_time|INT|NOT NULL|an integer represents the preperation time of the recipe|DEFAULT|none| 
@@ -94,9 +95,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 
 ## Recipe Ingredient Table
+A recipe ingredient is an ingredient that is used in a specific recipe. It defines how much of the ingredient is needed in the recipe with the measuring unit and quantity (amount).  
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |rec_ing_id|INT|NOT NULL|an ID for each ingredient used in to prepare the recipe|UNIQUE|primary| 
 |recipe_id|INT|NOT NULL|an ID for each recipe|UNIQUE|foreign links to the Recipe table| 
 |ingredient_id|INT|NOT NULL|an ID for each ingredient to be used in any recipe|UNIQUE|foreign links to the Ingredient table| 
@@ -104,36 +106,44 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |unit|NVARCHAR|NOT NULL|the unit used for measure the amount of each ingredient|DEFAULT|none| 
 
 ## Ingredient Table
+An ingredient is an edible item with a name, and can be used in a recipe. Once an ingredient is used in a recipe, it is used by the recipe ingredient entity to assign the amount and unit of the specific ingredient. 
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ingredient_id|INT|NOT NULL|an ID for each ingredient to be used in any recipe|UNIQUE|primary| 
 |name|STRING|NOT NULL|name of the ingredient|DEFAULT|none|
 
 ## User Table
+A user is an entity that can create, edit and remove recipes and cookbooks, and assign recipes to their personal cookbook collections. The user model contains basic details on the user, which can be updated to contain more data required for client applications.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |user_id|INT|NOT NULL|an integer id that reference the creator of this recipe|UNIQUE|primary| 
 |username|STRING|NOT NULL|a string represnts the name of the user|DEFAULT|none|
 
 
 ## Cookbook Table
+A cookbook can be seen as a custom collection of recipes assigned by a user. It contains a short description that can give further details on the recipes it contains, and it is managed by the user. 
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |cookbook_id|INT|NOT NULL|an id that represents the user cookbook|UNIQUE|primary|
 |name|STRING|NOT NULL|a string represents thar name of the user cookbook|DEFAULT|none|
 |user_id|INT|NOT NULL|an id that maps the cookbook id to the cookbook to its user id|UNIQUE|foreign links to the user table|
 
 ## Collections Table
+This table links the cookbook entities to their recipe entities, where a cookbook can have many recipes, and a recipe can be assigned to multiple cookbooks.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |cookbook_id|INT|NOT NULL|an id of the user's cookbook|UNIQUE|foreign links to the cookbook table|
 |recipe_id|INT|NOT NULL|an ID for each recipe|UNIQUE|foriegn links to recipe table|
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+
+![](uploads/RecipeAPI_-_D2_1.png)
+
+![](uploads/RecipeAPI_-_D2_2.png)
 
 ---
 
@@ -173,10 +183,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 ## Resources allocation 
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|                 **Task**                  | **Student** |**Estimated time**|
+|:-----------------------------------------:|:-----------:|:----------------:|
+|              Database Design              |           Hamza Abdalla            |    3 hrs    | 
+|              Database Design              |            Sehrish Khan            |    2 hrs    | 
+| Database Implementation (MySQL); diagrams |  Chubo Zeko  |    3 hrs    | 
+|      Database Implementation (MySQL)      |David Ochia|    2 hrs    | 
 |||| 
