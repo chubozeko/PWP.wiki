@@ -183,10 +183,10 @@ This table links the cookbook entities to their recipe entities, where a cookboo
 ---
 
 ## Resources allocation 
-|                 **Task**                  | **Student** |**Estimated time**|
-|:-----------------------------------------:|:-----------:|:----------------:|
-|              Database Design              |           Hamza Abdalla            |    3 hrs    | 
-|              Database Design              |            Sehrish Khan            |    2 hrs    | 
-| Database Implementation (MySQL); diagrams |  Chubo Zeko  |    3 hrs    | 
-|      Database Implementation (MySQL)      |David Ochia|    2 hrs    | 
+|                 **Task**                  | **Student** | **Estimated time** |
+|:-----------------------------------------:|:-----------:|:------------------:|
+|              Database Design              |           Hamza Abdalla            |       3 hrs        | 
+|              Database Design              |            Sehrish Khan            |       2 hrs        | 
+| Database Implementation (MySQL); diagrams |  Chubo Zeko  |       8 hrs        | 
+|      Database Implementation (MySQL)      |David Ochia|       2 hrs        | 
 |||| 
