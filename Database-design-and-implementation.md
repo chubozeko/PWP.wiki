@@ -87,7 +87,7 @@ A recipe contains the meal information such as recipe name, preparation time, co
 |recipe_name|STRING|NOT NULL|a string represents the name of the recipe|DEFAULT|none| 
 |prep_time|INT|NOT NULL|an integer represents the preperation time of the recipe|DEFAULT|none| 
 |cooking_time|INT|NOT NULL|an integer represents the cooking time of the recipe|DEFAULT|none| 
-|meal_type|STRING|NOT NULL|a string specifies the type of the meal|DEFAULT|none| 
+|meal_type|STRING|NULL|a string specifies the type of the meal|DEFAULT|none| 
 |calories|INT|NOT NULL|an integer represents the amount of calories that each recipe contains|DEFAULT|none| 
 |servings|INT|NOT NULL|an integer represents the number of servings for each meal|DEFAULT|none| 
 |instructions|STRING|NOT NULL|a string represents the instructions that should be followed to make the recipe|DEFAULT|none|  
