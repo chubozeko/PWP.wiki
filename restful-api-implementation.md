@@ -52,12 +52,46 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 ---
 
+### URI Resource Tree
+```
+api/ 
+├── chefs/
+│   └── {chef}
+│       ├── cookbooks/
+│       │   └── {cookbook}
+│       └── recipes/
+│           └── {recipe}
+├── cookbooks/
+├── recipes/
+│   └── {recipe}
+│       └── ingredients/
+│           └── {ingredient}
+└── ingredients/
+    └── {ingredient}
+```
+
+### Resources
+
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|      Resource name      | Resource url |                                  Resource description                                  |        Supported Methods         | Implemented |
+|:-----------------------:|:------------:|:--------------------------------------------------------------------------------------:|:--------------------------------:|:-----------:|
+|        All Chefs        |`/api/chefs`              |                     A collection of all the users (UserCollection)                     |        **GET**, **POST**         |             |
+|          Chef           |`/api/chefs/{chef}`              |                                A single user (UserItem)                                |         **GET**, **PUT**, **DELETE**         |             |
+|    Cookbooks by Chef    |`/api/chefs/{chef}/cookbooks/`              |   A collection of all the cookbooks created by a specific user (CookbookCollection)    |            **GET**, **POST**             |             |
+|    Cookbook by Chef     |`/api/chefs/{chef}/cookbooks/{cookbook}`              |                      A cookbook of a specific user (CookbookItem)                      |         **GET**, **PUT**, **DELETE**         |             |
+|     Recipes by Chef     |`/api/chefs/{chef}/recipes/`              |     A collection of all the recipes created by a specific user (RecipeCollection)      |            **GET**, **POST**             |             |
+|     Recipe by Chef      |`/api/chefs/{chef}/recipes/{recipe}`              |                    A recipe created by a specific user (RecipeItem)                    |         **GET**, **PUT**, **DELETE**         |             |
+|      All Cookbooks      |`/api/cookbooks/`              |                   A collection of all cookbooks (CookbookCollection)                   |               **GET**                |             |
+|       All Recipes       |`/api/recipes/`              |                     A collection of all recipes (RecipeCollection)                     |               **GET**                |             |
+|         Recipe          |`/api/recipes/{recipe}`              |                              A single recipe (RecipeItem)                              |               **GET**                |             |
+| Ingredients from Recipe |`/api/recipes/{recipe}/ingredients/`              | A collection of the ingredients used in a specific recipe (RecipeIngredientCollection) |            **GET**, **POST**             |             |
+| Ingredient from Recipe  |`/api/recipes/{recipe}/ingredients/{ingredient}`              |             An ingredient used in a specific recipe (RecipeIngredientItem)             |         **GET**, **PUT**, **DELETE**         |             |
+|     All Ingredients     |`/api/ingredients/`              |            A collection of all available ingredients (IngredientCollection)            |            **GET**, **POST**             |             |
+|       Ingredient        |`/api/ingredients/{ingredient}`              |                          A single ingredient (IngredientItem)                          |         **GET**, **PUT**, **DELETE**         |             |
+
+
+
 
 ---
 
