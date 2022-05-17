@@ -268,9 +268,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 ---
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
+|  **Task**  |          **Student**          | **Estimated time** |
+|:----------:|:-----------------------------:|:------------------:|
+| Chubo Zeko | List of Implemented Resources |       12 hrs       | 
 |||| 
 |||| 
 |||| 
