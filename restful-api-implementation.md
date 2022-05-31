@@ -212,7 +212,7 @@ The four elements of the Uniform Interface principle are implemented as discusse
    3. Self-descriptive messages of each request: 
    A server does not store any information about the requested resource by the client. Therefore, the client needs to send a particular description each time with a request. Like a resource named ‘All Chefs’ with URL identifier ‘/api/chefs’, has a resource description, ‘A collection of all the users (UserCollection).’
    4. HATEOAS (Hypermedia as the engines of the application state): 
-   We need to include links for each response so that the client can discover other resources easily. The links are implemented in EatHelp and discussed in the database implementation documentation.
+   We need to implement Hypermedia concepts by including links for each response so that the client can discover other resources easily. 
    In this way, the implementation of generalizability has been achieved so that every kind of client can access the resources in a same way. 
 
 3. Statelessness: 
@@ -245,7 +245,19 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+URL converters are used in our resource URLs to convert the parameters to the format needed to identify the resource from the database.
+We used the default converters used in Python, being the Integer converter. 
+We decided to use the resource models' IDs as the parameters in the URL as they were unique to each resource item in the database. 
+The converters were used on the following resource items:
+- **_UserItem_** (`/chefs/<int:chef>`)
+- **_CookbookItem_** (`/chefs/<int:chef>/cookbooks/<int:cookbook>`)
+- **_RecipeItem_** (`/recipes/<int:recipe>`)
+- **_RecipeIngredientItem_** (`/recipes/<int:recipe>/ingredients/<int:r_ingredient>`)
+- **_IngredientItem_** (`/ingredients/<int:ingredient>`)
+
+We did consider using a String converter for the **_UserItem_** resource by using the `username` of the user/chef instead of the `user_id`.
+This may have been a better solution, since the `username` is also a unique field, and it would increase the readability of the URL.
 
 ---
 
@@ -262,7 +274,12 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+The JSON schema validation was used in all the models to validate the incoming requests and provide information on the required properties.
+It is a good way to ensure the data from the response body is in the correct data type and format, and this eases the process of appending and updating the database.
+The static `json_schema` methods are mainly utilized for the body of the POST and PUT requests.
+For each schema, we decided to include the properties of the non-nullable fields of the model to ensure that a value was passed for those fields.
+These schemas can be found in the `models.py` file.
 
 ---
 
@@ -279,7 +296,39 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+
+Caching was used in the **_IngredientItem_** and **_UserItem_** resources because those are the resources that wouldn't need to be changed or updated regularly once they are added.
+We used a `SimpleCache` type of cache because it uses a local Python dictionary for caching, and our resources utilize a similar dictionary data structure to store the resource model data.
+
+- **_IngredientItem_** (with its collective **_IngredientCollection_**) = uses _cache_ in GET method 
+  - The **_IngredientItem_** is a model that contains the name of the ingredient (which is unique) and its id. 
+  - Based on that, the recipe ingredients can be created using the `ingredient_id`, and updated without altering the **_IngredientItem_** resource itself. 
+  - With that logic, the **_IngredientItem_** can be cached because it is the least likely resource to be changed or updated often.
+
+
+- **_UserItem_** (with its collective **_UserCollection_**) = uses _cache_ in GET method 
+  - Similar to the **_IngredientItem_**, the **_UserItem_** resource are unlikely to be altered from the database, so they can easily be accessed from the cache instead of constantly retrieving their unchanged data.
+
+
+- **_CookbookItem_** (with its collective **_CookbookCollection_**) = does NOT use _cache_ in GET method 
+  - The state of the cookbooks could change whenever a new cookbook is added or removed, or when recipes are added or removed from a particular cookbook.
+
+
+- **_RecipeItem_** (with its collective **_RecipeCollection_**) = does NOT use _cache_ in GET method 
+  - The recipes are constantly manipulated in this API, as they have several fields that can be updated. 
+  - The same recipe in a different cookbook may be altered to a user's preference or improved.
+
+
+- **_RecipeIngredientItem_** (with its collective **_RecipeIngredientCollection_**) = does NOT use _cache_ in GET method 
+  - The recipe ingredients do not need to be cached because although they are unique within a specific recipe, there can be recipe ingredients which have the same amount, unit and ingredient. 
+  - Perhaps the recipe ingredients of the same recipe in a different cookbook could be altered according to their calorie intake or removed to change the meal type.
+
+
+- **_CookbookRecipesItem_** (with its collective **_CookbookRecipesCollection_**) = does NOT use _cache_ in GET method 
+  - This resource only contains the cookbook_id and recipe_id which are used to connect the recipes to cookbooks. 
+  - The GET method would mainly be used to see the many-to-many relationships between the two resources, so it may not be necessary to add it to the cache.
+
 
 ---
 
@@ -296,14 +345,16 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+
+API authentication was not implemented at the moment since we don’t require session keys for user logins or API keys to restrict client access to certain API resources.
 
 ---
 
 ## Resources allocation
 |   **Task**    |            **Student**            | **Estimated time** |
 |:-------------:|:---------------------------------:|:------------------:|
-|  Basic Implementation   |        Chubo Zeko       |       14 hrs       | 
+|  Basic Implementation   |        Chubo Zeko       |       16 hrs       | 
 | URL Converters, Schema Validation | Hamza Abdulla |       2 hrs        | 
 | Wiki Documentation  |         Sehrish Khan        |       6 hrs        | 
 |||| 
