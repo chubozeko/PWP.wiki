@@ -106,6 +106,9 @@ api/
 │       └── recipes/
 │           └── {recipe}
 ├── cookbooks/
+│   └── {cookbook}
+│       └── recipes/
+│           └── {recipe}
 ├── recipes/
 │   └── {recipe}
 │       └── ingredients/

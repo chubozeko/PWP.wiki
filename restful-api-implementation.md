@@ -188,7 +188,35 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: 
+EatHelp conforms to the REST principles of Addressability, Uniform interface, and Statelessness. This is described in detail in this section. 
+1. Addressability: 
+Each resource has a particular URI. Whenever a client requests a particular resource from EatHelp, such as retrieving all the chefs, then they can use an HTTP GET method to get the requested information from the server using the `/api/chefs` URI. 
+2. Uniform Interface: 
+Uniform interface is the key differentiator that makes an API RESTful. Nowadays, the ubiquity of client devices either through laptops, mobile phones, desktops, etc., has increased, which makes it necessary that the clients can receive requests on any device in the same way. In a nutshell, different types of software applications should be able to interact in a uniform way with the server. 
+The four elements of the Uniform Interface principle are implemented as discussed below: 
+   1. Identification of resources: 
+   The resources that a client requests have a particular URI identifier. 
+   E.g. To retrieve all recipes from a particular chef, we would use `/api/chefs/{chef}/recipes`, where `{chef}` is the unique identifier (id) of the chef. 
+   2. Manipulations of resources through representations: 
+   The client receives a response that is represented in a JSON format. 
+   E.g.
+    ```json
+    {
+        "cookbook_id": 2,
+        "name": "Super Meals",
+        "user_id": 3,
+        "description": "Recipes for busy Superheroes"
+    }
+    ``` 
+   3. Self-descriptive messages of each request: 
+   A server does not store any information about the requested resource by the client. Therefore, the client needs to send a particular description each time with a request. Like a resource named ‘All Chefs’ with URL identifier ‘/api/chefs’, has a resource description, ‘A collection of all the users (UserCollection).’
+   4. HATEOAS (Hypermedia as the engines of the application state): 
+   We need to include links for each response so that the client can discover other resources easily. The links are implemented in EatHelp and discussed in the database implementation documentation.
+   In this way, the implementation of generalizability has been achieved so that every kind of client can access the resources in a same way. 
+
+3. Statelessness: 
+The concept of statelessness instructs that the server should not store any information about the session data related to the client. When a client sends a request to access any resource, everything that the server needs to respond to that requested resource is included in the request as parameters, and the server does not need to get those parameters separately. The state during a particular request is stored within the request sent by the client and the server understands the nature of the request and responds accordingly.  Whereas the client can store the information about the session in its own context. This is advantageous in terms of scalability because there is no burden of inter-server interactions, and visibility is increased because there are no extra parameters added to the request from the server-side.
 
 ---
 
@@ -273,11 +301,11 @@ Explain your authentication scheme here. Describe the authentication requirement
 ---
 
 ## Resources allocation
-|  **Task**  |          **Student**          | **Estimated time** |
-|:----------:|:-----------------------------:|:------------------:|
-| Chubo Zeko | List of Implemented Resources |       12 hrs       | 
-|||| 
-|||| 
+|   **Task**    |            **Student**            | **Estimated time** |
+|:-------------:|:---------------------------------:|:------------------:|
+|  Basic Implementation   |        Chubo Zeko       |       14 hrs       | 
+| URL Converters, Schema Validation | Hamza Abdulla |       2 hrs        | 
+| Wiki Documentation  |         Sehrish Khan        |       6 hrs        | 
 |||| 
 
 
