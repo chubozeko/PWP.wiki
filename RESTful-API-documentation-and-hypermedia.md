@@ -97,8 +97,9 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <strong>Put the link to your API documentation here</strong>
+:pencil2: 
 
+<strong><a href="https://eathelp-api.herokuapp.com/apidocs/">EatHelp API Documentation</a></strong>
 
 ---
 
@@ -124,7 +125,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|API Documentation|Chubo Zeko|4 hrs| 
+|API Documentation|Sehrish Khan|2 hrs| 
 |||| 
 |||| 
