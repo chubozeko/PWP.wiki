@@ -120,7 +120,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 ## Comments about the project
-
+The EatHelp API
 ---
 <details>
 <summary>
