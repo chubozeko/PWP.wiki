@@ -86,8 +86,8 @@ api/
 |     Recipes by Chef     |           `/api/chefs/{chef}/recipes/`           |     A collection of all the recipes created by a specific user (RecipeCollection)      |      **GET**, **POST**       |     Yes     |
 |     Recipe by Chef      |       `/api/chefs/{chef}/recipes/{recipe}`       |                    A recipe created by a specific user (RecipeItem)                    | **GET**, **PUT**, **DELETE** |     Yes     |
 |      All Cookbooks      |                `/api/cookbooks/`                 |                   A collection of all cookbooks (CookbookCollection)                   |           **GET**            |     Yes     |
-|  Recipes in a Cookbook  |       `/api/cookbooks/{cookbook}/recipes`        |            A collection of all recipes in a cookbooks (CookbookRecipesCollection)             |      **GET**, **POST**       |     Yes     |
-|  Recipe in a Cookbook   |   `/api/cookbooks/{cookbook}/recipes/{recipe}`   |                   A collection of all cookbooks (CookbookRecipesItem)                   | **GET**, **PUT**, **DELETE** |     Yes     |
+|  Recipes in a Cookbook  |       `/api/cookbooks/{cookbook}/recipes`        |         A collection of all recipes in a cookbook (CookbookRecipesCollection)         |      **GET**, **POST**       |     Yes     |
+|  Recipe in a Cookbook   |   `/api/cookbooks/{cookbook}/recipes/{recipe}`   |                  A collection of all cookbooks (CookbookRecipesItem)                   |     **GET**, **DELETE**      |     Yes     |
 |       All Recipes       |                 `/api/recipes/`                  |                     A collection of all recipes (RecipeCollection)                     |           **GET**            |     Yes     |
 |         Recipe          |             `/api/recipes/{recipe}`              |                              A single recipe (RecipeItem)                              |           **GET**            |     Yes     |
 | Ingredients from Recipe |       `/api/recipes/{recipe}/ingredients/`       | A collection of the ingredients used in a specific recipe (RecipeIngredientCollection) |      **GET**, **POST**       |     Yes     |
