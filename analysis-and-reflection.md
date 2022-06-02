@@ -79,18 +79,16 @@ Explain how you would improve your RESTful API and your client application. Try 
 :pencil2: 
 Following steps are suggested to improve the EatHelp API and the client application in future: 
 * **Adding Authentication:** We could implement API keys to restrict access to certain resources by only allowing some of the resource methods. (E.g. not allowing a client to DELETE a resource unless they have administrative privileges)
-* **Thorough Unit Testing: **The API was mainly tested using different HTTP methods on Postman. We weren’t able to implement any other tests on the API due to a late start on the project.
+* **Thorough Unit Testing:**The API was mainly tested using different HTTP methods on Postman. We weren’t able to implement any other tests on the API due to a late start on the project.
 * **Using custom URL converters:** We could improve the readability of the resource URLs by allowing different parameters in the URL and converting those to the required format, or by utilizing other unique identifiers as the parameters.
 * **Implementing Hypermedia**
-* **Adding CLI commands: **to install and run the API with different configurations
-* * extending more error handling: by attaching internal codes and description regarding errors
-* **releasing newer versions: ** of the existing API in future 
-* * improving documentation: for helping the clients with new features and improvements
+* **Adding CLI commands:** CLI commands will help further to install and run the API with different configurations
+* **extending more error handling:** currently, we have added error handling, more error handling can be added by attaching internal codes and description regarding errors
+* **releasing newer versions:** Improved versions of the existing API can be released in future 
+* **improving documentation:** For helping the clients with new features and improvements
 
-* **Feedback from users:** also ask normal users to try it once and use their feedback as an input for enhancing the implementation of the API.
+* **Feedback from users:** Taking useful feedback from  users to try it once and using their feedback as an input for enhancing the implementation of the API.
 
-
-•	for future implementation i think adding a complete functionality unit testing would benefit the API as it would revel the weaknesses and limitations it has. 
 
 ## Lessons learnt
 
