@@ -175,7 +175,7 @@ The individual reflection during completion of the EatHelp Web API project are l
 * I did not delegate the work efficiently, so the other group members didn’t always know which tasks they were meant to do and that ended up causing delays in completing tasks.
 * Going through the exercises was very essential to the project implementation, including the extra course sections on Lovelace.
 
-**David Ochia: **
+**David Ochia:**
 * This is a reflection on our group work on a course Programmable Web Project. The group is made up of four members which include Chubo, Hamza, and Sehrish on which Chubo was the leader of the team. Although the group was formed late within the course period, we first find it difficult to properly meet for proper discussion about the project due to other commitments by other team members. However, we try our best in our own individual time to some effort individually to study the material and gradually implement the project. As a team member, I could say the team leader (Chubo) did a good work organizing the team and assigning tasks within the short time we had. In addition to that, the team members are very responsive to the assigned task and put some effort to do as much as they could when possible.
 
 **Hamza Abdalla:**
