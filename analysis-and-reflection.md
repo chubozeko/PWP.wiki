@@ -127,7 +127,8 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: 
 
-The Programmable Web Project course allowed us the opportunity to learn, design, and implement a WebAPI using the REST architecture. 
+The Programmable Web Project course allowed us the opportunity to learn, design, and implement a WebAPI using the REST architecture. Although, it took us more time time to start the project, but we were able to fulfill the most crucical requirements to complete the functionality of EatHelp API on the basis of REST architecture and built the client application as well. 
+In future, we can work dedicatedly to improve and enhance the existing features. 
 
 
 
@@ -166,7 +167,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
 The individual reflection during completion of the EatHelp Web API project are listed below:
 
 **Chubo Zeko:**
@@ -174,13 +175,13 @@ The individual reflection during completion of the EatHelp Web API project are l
 * I did not delegate the work efficiently, so the other group members didn’t always know which tasks they were meant to do and that ended up causing delays in completing tasks.
 * Going through the exercises was very essential to the project implementation, including the extra course sections on Lovelace.
 
-* David Ouchia: 
+**David Ochia: **
 * This is a reflection on our group work on a course Programmable Web Project. The group is made up of four members which include Chubo, Hamza, and Sehrish on which Chubo was the leader of the team. Although the group was formed late within the course period, we first find it difficult to properly meet for proper discussion about the project due to other commitments by other team members. However, we try our best in our own individual time to some effort individually to study the material and gradually implement the project. As a team member, I could say the team leader (Chubo) did a good work organizing the team and assigning tasks within the short time we had. In addition to that, the team members are very responsive to the assigned task and put some effort to do as much as they could when possible.
 
-**Hamza Abdallah: **
+**Hamza Abdalla:**
 * The lack of communication between the group members, i took this course three times two of them i had to drop because there were no communication between the team members until the point we agree to drop the course together right before the deadline. so i hope that whomever organizing the course again can find a way to encourage the communication between the group members.
 
-**Sehrish Khan: **
+**Sehrish Khan:**
 * It was my first experience with building a WebAPI from scratch using REST architecture. Initially, I faced some difficulty to understand the basic concepts, but later I was able to catch up with the project development.
 * API documentation Using OpenAPI tools like Swagger interesting and makes sharing the API specifications with other developers easy. 
 * Working with this team was quite helpful. All of the group members, especially the team leader ‘Chubo’ supported me when I was not able to perform a task and helped me learn the important concepts during different stages of design, development, and testing of the EatHelp API.
@@ -224,6 +225,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: 
+The feedback on the course contents is given below: 
 
 * Programmable Web Project course was meticulously designed. Students with basic programming skills could also follow the exercises to build the skills needed for completing the project. 
 * Going through the exercises was very essential to the project implementation, including the extra course sections on Lovelace. The exercises are very essential at least for me to even start working on the project. I liked the way they are organized and how the amount of information provided in order to give the reader good background information before starting to implement anything and also the consistency of the example that we build up through out the exercise like the sensor hub or the storage unit.
