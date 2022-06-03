@@ -354,7 +354,7 @@ API authentication was not implemented at the moment since we don’t require se
 ## Resources allocation
 |   **Task**    |            **Student**            | **Estimated time** |
 |:-------------:|:---------------------------------:|:------------------:|
-|  Basic Implementation   |        Chubo Zeko       |       16 hrs       | 
+|  Basic Implementation   |        Chubo Zeko       |       18 hrs       | 
 | URL Converters, Schema Validation | Hamza Abdulla |       2 hrs        | 
 | Wiki Documentation  |         Sehrish Khan        |       6 hrs        | 
 |||| 
